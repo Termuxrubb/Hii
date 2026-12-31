@@ -1,0 +1,6 @@
+{
+  "name": "Metro Drive",
+  "description": "Open-world 3D driving and life-simulation Android game powered by Filament and Google Maps Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
